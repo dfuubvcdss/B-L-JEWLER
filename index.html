@@ -1,0 +1,84 @@
+export default function HomePage() {
+  return (
+    <main className="min-h-screen bg-white text-black px-8 py-12">
+      <section className="max-w-6xl mx-auto">
+        <h1 className="text-5xl font-bold mb-4">B&L Watches Co.</h1>
+
+        <p className="text-lg mb-10">
+          Luxury Watches • Fine Jewelry • Verified Sellers
+        </p>
+
+        <div className="grid md:grid-cols-3 gap-8">
+          <div className="border rounded-2xl p-6 shadow-sm">
+            <h2 className="text-2xl font-semibold mb-3">
+              Luxury Listings
+            </h2>
+            <p>Only real verified seller inventory.</p>
+          </div>
+
+          <div className="border rounded-2xl p-6 shadow-sm">
+            <h2 className="text-2xl font-semibold mb-3">
+              Secure Checkout
+            </h2>
+            <p>Protected payments with Stripe integration.</p>
+          </div>
+
+          <div className="border rounded-2xl p-6 shadow-sm">
+            <h2 className="text-2xl font-semibold mb-3">
+              Live Messaging
+            </h2>
+            <p>Direct buyer and seller conversations.</p>
+          </div>
+        </div>
+
+        <section className="mt-16">
+          <h2 className="text-3xl font-bold mb-6">
+            Why Choose Us
+          </h2>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="border rounded-2xl p-6">
+              <h3 className="text-xl font-semibold mb-2">
+                Verified Sellers
+              </h3>
+              <p>
+                Every seller goes through approval and identity
+                verification before listing products.
+              </p>
+            </div>
+
+            <div className="border rounded-2xl p-6">
+              <h3 className="text-xl font-semibold mb-2">
+                Admin Protection
+              </h3>
+              <p>
+                Listings, disputes, invoices, and transactions are
+                monitored through a dedicated admin dashboard.
+              </p>
+            </div>
+
+            <div className="border rounded-2xl p-6">
+              <h3 className="text-xl font-semibold mb-2">
+                Fast Checkout
+              </h3>
+              <p>
+                Smooth checkout experience using Stripe with optional
+                PayPal support.
+              </p>
+            </div>
+
+            <div className="border rounded-2xl p-6">
+              <h3 className="text-xl font-semibold mb-2">
+                Mobile Ready
+              </h3>
+              <p>
+                Fully responsive design built for desktop, tablet,
+                and mobile users.
+              </p>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  );
+}
